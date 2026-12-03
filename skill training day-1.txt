@@ -208,4 +208,38 @@ print(a)'''
 
 '''a.pop(0)
 print(a)'''
+'''a="Happy Father's Day"
+print(a)'''
+
+'''a.append(10)
+print(a)'''
+
+'''a.remove(True)
+print(a)'''
+
+'''a.pop(0)
+print(a)'''
+'''a="Happy Father's Day"
+print(a)'''
+
+'''a.append(10)
+print(a)'''
+
+'''a.remove(True)
+print(a)'''
+
+'''a.pop(0)
+print(a)'''
+'''a="Happy Father's Day"
+print(a)'''
+
+'''a.append(10)
+print(a)'''
+
+'''a.remove(True)
+print(a)'''
+
+'''a.pop(0)
+print(a)'''
+
 
