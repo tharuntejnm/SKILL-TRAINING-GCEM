@@ -154,4 +154,35 @@ for i in s:
     else:
         out+=i
 print(out)'''
-       
+for i in s:
+    if 'a'<=i<='z':
+        out+=i.upper()
+    elif 'A'<=i<='Z':
+        out+=i.lower()
+    else:
+        out+=i
+print(out)'''
+for i in s:
+    if 'a'<=i<='z':
+        out+=i.upper()
+    elif 'A'<=i<='Z':
+        out+=i.lower()
+    else:
+        out+=i
+print(out)'''
+for i in s:
+    if 'a'<=i<='z':
+        out+=i.upper()
+    elif 'A'<=i<='Z':
+        out+=i.lower()
+    else:
+        out+=i
+print(out)'''
+for i in s:
+    if 'a'<=i<='z':
+        out+=i.upper()
+    elif 'A'<=i<='Z':
+        out+=i.lower()
+    else:
+        out+=i
+print(out)'''
